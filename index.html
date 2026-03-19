@@ -1,157 +1,195 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Educa+</title>
- 
+
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
 <body>
+
+    <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="#">
                 <img src="logo.png" class="logo">
             </a>
+
             <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
+
             <div class="collapse navbar-collapse" id="menu">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Início</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#materias">Matérias</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#sobre">Sobre</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contato">Contato</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#materias">Matérias</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <section class="hero section">
+    <!-- HERO -->
+    <section class="hero">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center text-center text-md-start">
+
                 <div class="col-md-6">
-                    <h1>Educação de qualidade para <span class="text-success">todos</span></h1>
-                    <p><span class="text-success">
-                        O Educa+ ajuda estudantes com conteúdos gratuitos para melhorar nos estudos.
-                    </span></p>
-                    <a href="#materias" class="btn btn-educa">
-                        Ver matérias
-                    </a>
+                    <h1>Educação de qualidade para todos</h1>
+                    <p>
+                        Plataforma gratuita com conteúdos simples e diretos para você aprender mais rápido.
+                    </p>
+                    <a href="#materias" class="btn btn-educa">Ver matérias</a>
                 </div>
-                <div class="col-md-6 text-center">
+
+                <div class="col-md-6 text-center mt-4 mt-md-0">
                     <img src="logo.png" class="hero-logo">
                 </div>
+
             </div>
         </div>
     </section>
 
+    <!-- MATÉRIAS -->
     <section id="materias" class="section">
-        <div class="container text-center">
-            <h2 class="titulo">Matérias</h2>
-            <div class="row g-4">
-                <div class="col-md-3 d-flex">
-                    <div class="card materia-card w-100">
+        <div class="container">
+            <h2 class="titulo">O que você vai aprender</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-3">
+                    <div class="materia-card">
                         <h4>Matemática</h4>
-                        <p>Aprenda cálculos e lógica.</p>
+                        <p>Aprenda contas, lógica e resolução de problemas.</p>
                     </div>
                 </div>
-                <div class="col-md-3 d-flex">
-                    <div class="card materia-card w-100">
+
+                <div class="col-md-3">
+                    <div class="materia-card">
                         <h4>Português</h4>
-                        <p>Gramática e interpretação.</p>
+                        <p>Gramática, leitura e interpretação de textos.</p>
                     </div>
                 </div>
-                <div class="col-md-3 d-flex">
-                    <div class="card materia-card w-100">
+
+                <div class="col-md-3">
+                    <div class="materia-card">
                         <h4>Ciências</h4>
-                        <p>Entenda o mundo natural.</p>
+                        <p>Entenda fenômenos da natureza de forma simples.</p>
                     </div>
                 </div>
-                <div class="col-md-3 d-flex">
-                    <div class="card materia-card w-100">
+
+                <div class="col-md-3">
+                    <div class="materia-card">
                         <h4>História</h4>
-                        <p>Conheça o passado da humanidade.</p>
+                        <p>Conheça os principais acontecimentos do mundo.</p>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
-    <section class="numeros">
-        <div class="container text-center">
+    <!-- NÚMEROS -->
+    <section class="numeros text-center">
+        <div class="container">
             <div class="row">
+
                 <div class="col-md-3">
                     <h2>2500+</h2>
                     <p>Alunos ajudados</p>
                 </div>
+
                 <div class="col-md-3">
                     <h2>120+</h2>
                     <p>Materiais disponíveis</p>
                 </div>
+
                 <div class="col-md-3">
                     <h2>30+</h2>
                     <p>Aulas criadas</p>
                 </div>
+
                 <div class="col-md-3">
                     <h2>100%</h2>
                     <p>Gratuito</p>
                 </div>
+
             </div>
         </div>
     </section>
 
+    <!-- SOBRE -->
     <section id="sobre" class="section">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center text-center text-md-start">
+
                 <div class="col-md-6">
                     <h2 class="titulo">Sobre o Educa+</h2>
                     <p>
-                        O Educa+ é um projeto educacional criado para oferecer reforço escolar gratuito
-                        para estudantes que precisam de ajuda nas matérias da escola.
+                        O Educa+ é um projeto que oferece reforço escolar gratuito,
+                        ajudando estudantes a aprender de forma simples, prática e acessível.
                     </p>
                 </div>
-                <div class="col-md-6 text-center">
+
+                <div class="col-md-6 text-center mt-4 mt-md-0">
                     <img src="logo.png" class="sobre-logo">
                 </div>
+
             </div>
         </div>
     </section>
 
+    <!-- CONTATO -->
     <section id="contato" class="section contato">
         <div class="container">
-            <h2 class="titulo text-center">Contato</h2>
+            <h2 class="titulo">Contato</h2>
+
             <div class="row justify-content-center">
                 <div class="col-md-6">
+
                     <form>
                         <input type="text" class="form-control mb-3" placeholder="Nome">
                         <input type="email" class="form-control mb-3" placeholder="Email">
+                        <input type="text" class="form-control mb-3" placeholder="Telefone">
+
+                        <select>
+                            <option>Ser voluntário</option>
+                            <option>Fazer inscrição</option>
+                            <option>Doar itens</option>
+                        </select>
+
                         <textarea class="form-control mb-3" rows="4" placeholder="Mensagem"></textarea>
-                        <button class="btn btn-educa w-100">
-                            Enviar
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Enviar mensagem
                         </button>
                     </form>
+
+                    <br><br>
+
+
+            <h2 class="titulo">Localização</h2>
+
+                    <div class="col-md-6">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7350.568522931652!2d-47.06330535156118!3d-22.902883785460027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c922a163a8fd%3A0xe38fc10075dbb238!2sEsta%C3%A7%C3%A3o%20Cultura%20-%20Prefeito%20Ant%C3%B4nio%20da%20Costa%20Santos!5e0!3m2!1spt-BR!2sbr!4v1773933028624!5m2!1spt-BR!2sbr"
+                            width="500" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" ></iframe>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
-        <div class="container text-center">
-            <p>© 2026 Educa+ | Reforço Escolar Gratuito</p>
-        </div>
+    <!-- FOOTER -->
+    <footer class="footer text-center">
+        <p>© 2026 Educa+ | Reforço Escolar Gratuito</p>
     </footer>
-
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 

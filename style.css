@@ -1,80 +1,180 @@
-body{
-font-family: Arial, sans-serif;
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
 }
 
-.logo{
-height:70px;
-width:70px;
-object-fit:cover;
-border-radius:50%;
+/* LOGO */
+.logo {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
 }
 
-.hero{
-    background: linear-gradient(135deg, #3c8fd3 0%, #72a3ca 60%, #a5b9ca 100%) ;
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #3c8fd3, #72a3ca, #a5b9ca);
     min-height: 85vh;
-    position: relative;
-    overflow: hidden;
-}
-.hero-logo{
-width:220px;
-border-radius:50%;
+    display: flex;
+    align-items: center;
+    color: white;
 }
 
-.hero h1{
-    font-size: 3.5rem;
+.hero-logo {
+    width: 220px;
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-size: 3rem;
     font-weight: bold;
 }
 
-.section{
-padding:70px 20px;
+.hero p {
+    font-size: 1.2rem;
+    margin: 20px 0;
 }
 
-.titulo{
-margin-bottom:40px;
-font-weight:bold;
-color:rgb(0, 0, 0);
+/* BOTÃO */
+.btn-educa {
+    background: #2ecc71;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+    transition: 0.3s;
 }
 
-.materia-card{
-height:200px;
-
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-
-text-align:center;
-
-padding:25px;
-
-border:none;
-
-box-shadow:0 6px 18px rgb(143, 191, 52);
-
-transition:0.3s;
+.btn-educa:hover {
+    background: #27ae60;
 }
 
-.materia-card:hover{
-transform:translateY(-6px);
+/* SEÇÕES */
+.section {
+    padding: 80px 20px;
 }
 
-.numeros{
-background:rgb(1, 128, 233);
-color:white;
-padding:60px 20px;
+.titulo {
+    margin-bottom: 50px;
+    font-weight: bold;
+    text-align: center;
 }
 
-.sobre-logo{
-width:180px;
-border-radius:50%;
+/* CARDS */
+.materia-card {
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+    border-radius: 15px;
+
+    background: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
 }
 
-.contato{
-background:#f5f5f5;
+.materia-card:hover {
+    transform: translateY(-8px);
 }
 
-.footer{
-background:rgb(1, 128, 233);
-color:white;
-padding:20px;
+
+/* NOVO ESTILO DOS CARDS */
+.materia-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.materia-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ÍCONE */
+.icon-box {
+    width: 55px;
+    height: 55px;
+    background: #eaf2ff;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULO */
+.materia-card h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+.materia-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* LISTA */
+.materia-card ul {
+    padding-left: 18px;
+    margin-top: 10px;
+}
+
+.materia-card ul li {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+/* NÚMEROS */
+.numeros {
+    background: #3c8fd3;
+    color: white;
+    padding: 70px 20px;
+}
+
+.numeros h2 {
+    font-size: 2.5rem;
+}
+
+/* SOBRE */
+.sobre-logo {
+    width: 180px;
+    border-radius: 50%;
+}
+
+/* CONTATO */
+.contato {
+    background: #f8f9fa;
+}
+
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+iframe {
+    border-radius: 15px;
+    min-height: 300px;
+    width: 650px;
+}
+
+/* FOOTER */
+.footer {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
 }
