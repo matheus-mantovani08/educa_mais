@@ -1,0 +1,80 @@
+body{
+font-family: Arial, sans-serif;
+}
+
+.logo{
+height:70px;
+width:70px;
+object-fit:cover;
+border-radius:50%;
+}
+
+.hero{
+    background: linear-gradient(135deg, #3c8fd3 0%, #72a3ca 60%, #a5b9ca 100%) ;
+    min-height: 85vh;
+    position: relative;
+    overflow: hidden;
+}
+.hero-logo{
+width:220px;
+border-radius:50%;
+}
+
+.hero h1{
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+.section{
+padding:70px 20px;
+}
+
+.titulo{
+margin-bottom:40px;
+font-weight:bold;
+color:rgb(0, 0, 0);
+}
+
+.materia-card{
+height:200px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+padding:25px;
+
+border:none;
+
+box-shadow:0 6px 18px rgb(143, 191, 52);
+
+transition:0.3s;
+}
+
+.materia-card:hover{
+transform:translateY(-6px);
+}
+
+.numeros{
+background:rgb(1, 128, 233);
+color:white;
+padding:60px 20px;
+}
+
+.sobre-logo{
+width:180px;
+border-radius:50%;
+}
+
+.contato{
+background:#f5f5f5;
+}
+
+.footer{
+background:rgb(1, 128, 233);
+color:white;
+padding:20px;
+}
